@@ -1,5 +1,5 @@
 // Offline-first service worker. Bump VERSION on every deploy.
-const VERSION = 'coq-v1.0.0';
+const VERSION = 'coq-v1.0.1';
 const SHELL = ['./', 'index.html', 'styles.css', 'app.js', 'data.js', 'manifest.webmanifest', 'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png'];
 
 self.addEventListener('install', e => {

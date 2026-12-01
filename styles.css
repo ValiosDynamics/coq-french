@@ -80,7 +80,7 @@ h1, h2, h3 { margin: .3em 0; font-weight: 900; }
 .unit-banner small { opacity: .85; font-weight: 800; font-size: .72rem; letter-spacing: .05em; }
 .ub-btns { display: flex; flex-direction: column; gap: 6px; }
 .unit.locked .unit-banner { filter: saturate(.25) brightness(.95); }
-.path { display: flex; flex-direction: column; align-items: center; gap: 18px; padding: 26px 0 8px; }
+.path { display: flex; flex-direction: column; align-items: center; gap: 34px; padding: 44px 0 12px; }
 .node-wrap { position: relative; }
 .node { width: 74px; height: 68px; border-radius: 50%; font-size: 1.7rem; color: #fff; background: var(--uc); box-shadow: 0 7px 0 rgba(0,0,0,.22); font-weight: 900; transition: transform .08s; }
 .node:active { transform: translateY(5px); box-shadow: 0 2px 0 rgba(0,0,0,.22); }
